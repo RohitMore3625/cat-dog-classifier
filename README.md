@@ -71,7 +71,7 @@ Final probabilities  {Cat, Dog, Human}
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/<your-username>/cat-dog-classifier.git
+git clone https://github.com/RohitMore3625/cat-dog-classifier.git
 cd cat-dog-classifier
 ```
 
